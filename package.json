@@ -1,0 +1,22 @@
+{
+  "name": "@missionos/agent-tiger",
+  "version": "1.0.0",
+  "description": "Tiger J. — Mission Discovery Lead. Transforms vague client needs into structured, actionable mission briefs.",
+  "author": "Oppdrag <team@oppdrag.tech>",
+  "license": "UNLICENSED",
+  "private": false,
+  "keywords": ["ai-agent", "missionos", "oppdrag", "mission-discovery", "llm"],
+  "homepage": "https://oppdrag.tech/missionos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ForOppdrag/missionos-agent-tiger"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0"
+  }
+}
