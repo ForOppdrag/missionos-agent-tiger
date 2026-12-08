@@ -153,6 +153,14 @@ Tiger J. is one of 7 AI agents in the MissionOS platform:
 
 ---
 
+## Repository scope
+
+This public repository documents an agent interface in the MissionOS ecosystem. The proprietary implementation and platform runtime are not distributed here. API examples describe the platform contract, not a standalone hosted service or a verified performance benchmark.
+
+Generated outputs are advisory and should be checked against the original requirements and supporting evidence.
+
+Related documentation: [Oppdrag.tech GitHub profile](https://github.com/ForOppdrag) · [Company website](https://oppdrag.tech/).
+
 ## License
 
 `UNLICENSED` — Implementation is proprietary to [Oppdrag](https://oppdrag.tech).  
